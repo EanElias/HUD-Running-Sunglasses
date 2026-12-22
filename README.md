@@ -1,27 +1,21 @@
-# HUD-Running-Sunglasses
-Wearable heads-up display (HUD) sunglasses for runners. Arduino Uno/ESP32 + OLED + IMU-based step detection
+# Smart Sunglasses
 
-Purpose:
-Traditional wathces require runners to look down, breaking rhythm and increasing risk. This project creates a light weight, low-cost heads-up display that projects running stats directly into the athlete's line of sight
+This repository separates the Smart Sunglasses work into branches:
 
-Features:
--OLED HUD pojected onto sunglasses lens
--Step detection using MPU-6050 accelerometer
--Arduino Uno/ESP32 microcontroller handling display + data
--Battery bank
--Wearable-mounted prototype
+- `hardware` - sunglasses hardware design, testing, and embedded code.
+- `app` - the Flutter Smart Sunglasses App, in `App/sunglasses_app`.
+- `main` - the existing default branch, kept unchanged for compatibility.
 
-Project Timeline:
-See full engineering log at https://docs.google.com/document/d/1MAMqGF5jBbjrJmvDIPH2y4-7IAfLfyklOYgSPHq4_tc/edit?usp=sharing
+## App branch
 
-Code:
-All code versions are stored in /code
+Switch to `app`, then run the Flutter project from `App/sunglasses_app`:
 
-Diagrams:
-Found in /hardware
+```powershell
+cd App\sunglasses_app
+flutter pub get
+flutter run
+```
 
-Photos:
-Prototype photos located in /photos
+## Hardware branch
 
-Author:
-Ean -- Junior student, runner, and engineering enthusiast
+Switch to `hardware` for the sunglasses hardware materials and firmware. Existing hardware files and history are preserved from `main`.
