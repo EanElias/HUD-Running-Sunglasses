@@ -19,3 +19,5 @@ flutter run
 ## Hardware branch
 
 Switch to `hardware` for the sunglasses hardware materials and firmware. Existing hardware files and history are preserved from `main`.
+
+The `app` branch keeps the Flutter project and app materials under `App/`; the `Sunglasses/` hardware tree is maintained on `hardware`.
